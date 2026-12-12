@@ -16,3 +16,32 @@ if(slides.length&&controls){
   };
   controls.querySelectorAll('[data-step]').forEach(button=>button.addEventListener('click',()=>show(current+Number(button.dataset.step))));
 }
+
+// Progressive scroll reveal / Поступова поява під час прокручування
+const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
+const desktopMotion=window.matchMedia('(min-width: 801px) and (pointer: fine)');
+const revealItems=[...document.querySelectorAll('main > .section, main > section:not(.showcase)')];
+let revealObserver=null;
+function configureReveal(){
+ revealObserver?.disconnect();
+ document.documentElement.classList.remove('motion-ready');
+ revealItems.forEach(el=>el.classList.remove('reveal-pending','reveal-visible'));
+ if(motionPreference.matches||!('IntersectionObserver' in window))return;
+ revealObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.remove('reveal-pending');entry.target.classList.add('reveal-visible');revealObserver.unobserve(entry.target);}});},{threshold:0,rootMargin:'0px 0px -20px 0px'});
+ revealItems.forEach(el=>{if(el.getBoundingClientRect().top>window.innerHeight){el.classList.add('reveal-pending');revealObserver.observe(el);}});
+ document.documentElement.classList.add('motion-ready');
+}
+configureReveal();
+motionPreference.addEventListener?.('change',configureReveal);
+// Lightweight desktop parallax / Легкий паралакс для комп’ютерів
+const showcase=document.querySelector('.showcase');
+let framePending=false;
+function paintParallax(){
+ framePending=false;
+ if(!showcase)return;
+ const bounds=showcase.getBoundingClientRect();
+ const offset=motionPreference.matches||!desktopMotion.matches||bounds.bottom<0?0:Math.max(-24,Math.min(24,-bounds.top*.08));
+ showcase.style.setProperty('--parallax',offset+'px');
+}
+function scheduleParallax(){if(!framePending){framePending=true;requestAnimationFrame(paintParallax);}}
+if(showcase){window.addEventListener('scroll',scheduleParallax,{passive:true});window.addEventListener('resize',scheduleParallax);motionPreference.addEventListener?.('change',scheduleParallax);desktopMotion.addEventListener?.('change',scheduleParallax);scheduleParallax();}
