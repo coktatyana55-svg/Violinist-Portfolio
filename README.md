@@ -1,21 +1,32 @@
-# Violinist Portfolio
+# Violinist Portfolio — preview
 
-Independent musician website inspired by the public navigation and content structure of https://www.david-garrett.com/en/. No original artist assets or identity are included.
+Independent static musician portfolio inspired by https://www.david-garrett.com/en/. No hosting configured. Not a pixel-perfect or production-ready release.
 
-## Local development
-Run `python -m http.server 8000` from the project root and open http://localhost:8000. No build or dependencies required.
+## Run locally (Windows / VS Code)
+Clone the repository or extract the ZIP, open the project folder in VS Code, then run:
+```bash
+python -m http.server 8000
+```
+Open http://localhost:8000. Stop the server with Ctrl+C. Python 3 is required for this server. The website itself uses HTML, CSS and JavaScript without a build step.
 
-## Status
-Initial implementation; reference visual measurements and browser tests pending. Demo content must be replaced before release. No hosting configured.
+## Architecture
+- index.html: homepage, five campaign slides, news, concerts, video and artist introduction.
+- pages/: news, about, live, music, repertoire, media, shop, contact, legal, privacy.
+- css/: shared styles, media and catalogue styles.
+- js/: navigation, carousel, motion, media viewer and catalogue interactions.
+- data/: album and concert JSON files.
+- assets/: original demo illustrations and video placement instructions.
+- tests/: Playwright browser tests.
+- docs/: visual review and maintenance instructions.
 
-## v0.2.0
-Homepage campaign carousel, editorial news, concert section, video placeholder and original abstract SVG. Manual slide controls; no autoplay. Visual design is an independent interpretation; reference screenshots and browser testing not completed. Replace demo media and content before release.
+## Content updates
+Replace demo illustrations with authorized artist photos; update image paths and alt text. Place an authorized MP4 at assets/videos/performance.mp4. Edit data/albums.json and data/concerts.json, preserving their schema. Dates use YYYY-MM-DD. All current catalogue entries are demonstrations. Update demo labels and rendering logic only after verifying real data. No ticketing, checkout, newsletter or contact backend is configured.
 
-## v0.3.0
-Media gallery with category filters and native dialog viewer, keyboard navigation, local video previews and optional assets/videos/performance.mp4. Six demo cards reuse three original illustrations. No actual artist photos or video supplied. Browser tests pending.
+## Tests
+Install Node.js and Python 3, then run npm install, npx playwright install chromium, npm test. View the report with npm run test:report. Tests are authored but not executed or validated; selectors may require corrections. Firefox, WebKit, real video and visual comparison remain pending.
 
-## v0.4.0 — checklist item 10
-Music and Live catalogues load separate JSON files, with search, filters, track lists and date sorting. All entries are explicitly fictional demonstrations. Replace data and extend ticket/streaming links before release. Browser testing pending.
+## Delivery limitations
+Reference-inspired structure, not verified visual equivalence. Artist biography, actual media, release and concert information, legal review, language switching, article details and external integrations remain pending. Do not publish as a finished site. See docs/visual-review.md.
 
-## Checklist items 11–12
-Added Repertoire, Shop, Legal Info and Privacy draft pages and expanded navigation. Added progressive scroll reveals, slide and mobile-menu transitions, hover effects and desktop-only bounded parallax. Reduced-motion preference is respected. Browser testing and reference visual comparison remain pending. Shop has no checkout; legal drafts require review.
+## History
+0.1: seven-page skeleton. 0.2: homepage. 0.3: gallery and video preview. 0.4: catalogues. Later changes: expanded navigation, motion, QA scaffold and structural visual review.
