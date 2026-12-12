@@ -7,3 +7,6 @@ Run `python -m http.server 8000` from the project root and open http://localhost
 
 ## Status
 Initial implementation; reference visual measurements and browser tests pending. Demo content must be replaced before release. No hosting configured.
+
+## v0.2.0
+Homepage campaign carousel, editorial news, concert section, video placeholder and original abstract SVG. Manual slide controls; no autoplay. Visual design is an independent interpretation; reference screenshots and browser testing not completed. Replace demo media and content before release.
