@@ -27,3 +27,9 @@ nav a[aria-current=page]{color:var(--accent)}.reveal-pending:focus-within{opacit
 
 /* Reference-inspired layout refinements / Уточнення макета за референсом */
 .slide-4{background-color:#463b32;background-blend-mode:normal,soft-light}.more-stories{border-top:1px solid #b8afa5}.community{text-align:center;background:#171717}.community h2{margin-top:0}header nav{min-width:0}h1,h2,h3{overflow-wrap:anywhere}@media(min-width:801px){header{gap:1rem}header nav{justify-content:flex-end;gap:clamp(.5rem,1.2vw,1.4rem)}}
+
+/* Editorial refinement / Уточнення редакційного стилю */
+.home header{padding-block:1rem}.home .brand{font-size:clamp(1rem,2vw,1.5rem);white-space:nowrap}.home nav a{font-weight:600}.home .slide{min-height:calc(100svh - 76px)}.home .slide-copy{width:min(100%,48rem)}.home .slide h1{font-size:clamp(2.6rem,6.5vw,7rem);line-height:1.02}.home .eyebrow{text-transform:uppercase;font-size:.75rem;font-weight:600}.home .section{padding-block:clamp(3rem,7vw,7rem)}.home .section h2{margin:0 0 1.5rem}.home .editorial .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1rem,2vw,2rem)}.home .news-card h3{font-size:clamp(1.15rem,2vw,1.7rem);margin:.5rem 0}.home .news-card .art{aspect-ratio:4/3}.art-3{background-image:url('../assets/images/media-stage.svg')}.home .film>*{min-width:0}.home .slide-controls button{min-width:44px;min-height:44px}.home .community{border-top:1px solid #ffffff22}
+@media(max-width:1024px){.home .editorial .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.home .slide{min-height:76svh;background-position:center,65% center}.home .slide-copy{padding-bottom:5rem}.home nav a{padding:.5rem 0}.home .menu{min-height:44px}}
+@media(max-width:480px){.home .editorial .grid{grid-template-columns:1fr}.home .slide-controls{gap:.5rem}.home .slide h1{max-width:100%}}
