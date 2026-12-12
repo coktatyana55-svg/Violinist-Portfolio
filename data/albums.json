@@ -1,0 +1,31 @@
+[
+  {
+    "id": "demo-classical",
+    "title": "Classical Sessions",
+    "year": 2026,
+    "genre": "classical",
+    "tracks": [
+      "Demo track 01",
+      "Demo track 02"
+    ]
+  },
+  {
+    "id": "demo-crossover",
+    "title": "Beyond Strings",
+    "year": 2025,
+    "genre": "crossover",
+    "tracks": [
+      "Demo track 01",
+      "Demo track 02"
+    ]
+  },
+  {
+    "id": "demo-live",
+    "title": "Live Sessions",
+    "year": 2024,
+    "genre": "live",
+    "tracks": [
+      "Demo track 01"
+    ]
+  }
+]
