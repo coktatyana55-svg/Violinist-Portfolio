@@ -24,3 +24,6 @@ header{display:flex;align-items:center;justify-content:space-between;gap:2rem;pa
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* Current page and focus / Поточна сторінка та фокус */
 nav a[aria-current=page]{color:var(--accent)}.reveal-pending:focus-within{opacity:1!important;transform:none!important}
+
+/* Reference-inspired layout refinements / Уточнення макета за референсом */
+.slide-4{background-color:#463b32;background-blend-mode:normal,soft-light}.more-stories{border-top:1px solid #b8afa5}.community{text-align:center;background:#171717}.community h2{margin-top:0}header nav{min-width:0}h1,h2,h3{overflow-wrap:anywhere}@media(min-width:801px){header{gap:1rem}header nav{justify-content:flex-end;gap:clamp(.5rem,1.2vw,1.4rem)}}
