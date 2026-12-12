@@ -13,3 +13,6 @@ Homepage campaign carousel, editorial news, concert section, video placeholder a
 
 ## v0.3.0
 Media gallery with category filters and native dialog viewer, keyboard navigation, local video previews and optional assets/videos/performance.mp4. Six demo cards reuse three original illustrations. No actual artist photos or video supplied. Browser tests pending.
+
+## v0.4.0 — checklist item 10
+Music and Live catalogues load separate JSON files, with search, filters, track lists and date sorting. All entries are explicitly fictional demonstrations. Replace data and extend ticket/streaming links before release. Browser testing pending.
