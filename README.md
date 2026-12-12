@@ -16,3 +16,6 @@ Media gallery with category filters and native dialog viewer, keyboard navigatio
 
 ## v0.4.0 — checklist item 10
 Music and Live catalogues load separate JSON files, with search, filters, track lists and date sorting. All entries are explicitly fictional demonstrations. Replace data and extend ticket/streaming links before release. Browser testing pending.
+
+## Checklist items 11–12
+Added Repertoire, Shop, Legal Info and Privacy draft pages and expanded navigation. Added progressive scroll reveals, slide and mobile-menu transitions, hover effects and desktop-only bounded parallax. Reduced-motion preference is respected. Browser testing and reference visual comparison remain pending. Shop has no checkout; legal drafts require review.
