@@ -23,10 +23,12 @@ Open http://localhost:8000. Stop the server with Ctrl+C. Python 3 is required fo
 Replace demo illustrations with authorized artist photos; update image paths and alt text. Place an authorized MP4 at assets/videos/performance.mp4. Edit data/albums.json and data/concerts.json, preserving their schema. Dates use YYYY-MM-DD. All current catalogue entries are demonstrations. Update demo labels and rendering logic only after verifying real data. No ticketing, checkout, newsletter or contact backend is configured.
 
 ## Tests
-Install Node.js and Python 3, then run npm install, npx playwright install chromium, npm test. View the report with npm run test:report. Tests are authored but not executed or validated; selectors may require corrections. Firefox, WebKit, real video and visual comparison remain pending.
+Install Node.js and Python 3, then run npm install, npx playwright install chromium, npm test. View the report with npm run test:report. First GitHub Actions run: 16 tests passed in 7.2 seconds on Chromium, including 110 page/viewport combinations. See https://github.com/coktatyana55-svg/Violinist-Portfolio/actions/runs/49008793596. Firefox, WebKit, real video and visual comparison remain pending.
 
 ## Delivery limitations
 Reference-inspired structure, not verified visual equivalence. Artist biography, actual media, release and concert information, legal review, language switching, article details and external integrations remain pending. Do not publish as a finished site. See docs/visual-review.md.
 
 ## History
 0.1: seven-page skeleton. 0.2: homepage. 0.3: gallery and video preview. 0.4: catalogues. Later changes: expanded navigation, motion, QA scaffold and structural visual review.
+
+QA notes: optional performance.mp4 is absent (expected HEAD 404); action runtime deprecation warnings remain. Passing tests do not establish visual equivalence.
