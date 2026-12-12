@@ -10,3 +10,6 @@ Initial implementation; reference visual measurements and browser tests pending.
 
 ## v0.2.0
 Homepage campaign carousel, editorial news, concert section, video placeholder and original abstract SVG. Manual slide controls; no autoplay. Visual design is an independent interpretation; reference screenshots and browser testing not completed. Replace demo media and content before release.
+
+## v0.3.0
+Media gallery with category filters and native dialog viewer, keyboard navigation, local video previews and optional assets/videos/performance.mp4. Six demo cards reuse three original illustrations. No actual artist photos or video supplied. Browser tests pending.
