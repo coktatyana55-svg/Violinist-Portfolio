@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2027-05-15",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "venue": "Demo venue",
+    "status": "demo"
+  },
+  {
+    "date": "2027-06-12",
+    "city": "Lviv",
+    "country": "Ukraine",
+    "venue": "Demo venue",
+    "status": "demo"
+  },
+  {
+    "date": "2026-01-15",
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "venue": "Demo archive",
+    "status": "demo"
+  }
+]
