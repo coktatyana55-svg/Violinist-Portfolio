@@ -32,3 +32,5 @@ Reference-inspired structure, not verified visual equivalence. Artist biography,
 0.1: seven-page skeleton. 0.2: homepage. 0.3: gallery and video preview. 0.4: catalogues. Later changes: expanded navigation, motion, QA scaffold and structural visual review.
 
 QA notes: optional performance.mp4 is absent (expected HEAD 404); action runtime deprecation warnings remain. Passing tests do not establish visual equivalence.
+
+Video configuration: after adding an authorized MP4, set data-src="assets/videos/performance.mp4" in index.html and data-src="../assets/videos/performance.mp4" in pages/media.html. Empty data-src disables network probing and retains local preview.
