@@ -7,6 +7,7 @@ if(siteNav){
  links.forEach(a=>{if(a.textContent.trim()==='Home')return;(/^(News|About|About Me|Live|Music|Repertoire)$/i.test(a.textContent.trim())?left:right).append(a);});
  siteNav.replaceChildren(left,right);
 }
+/* Move the page heading into its banner / Перенесення заголовка до банера */
 if(!document.body.classList.contains('home')){
  const main=document.querySelector('main'),heading=main?.querySelector('h1');
  if(heading){const banner=document.createElement('section');banner.className='page-banner';banner.setAttribute('aria-label','Page introduction');banner.append(heading);main.before(banner);}
@@ -22,7 +23,8 @@ const controls=document.querySelector('.slide-controls');
 let current=0;
 if(slides.length&&controls){
   controls.hidden=false;
-  const show=(index)=>{
+  /* Update active slide and counter / Оновлення активного слайда та лічильника */
+const show=(index)=>{
     current=(index+slides.length)%slides.length;
     slides.forEach((slide,i)=>{slide.hidden=i!==current;});
     document.querySelector('#slide-count').textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
@@ -35,6 +37,7 @@ const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
 const desktopMotion=window.matchMedia('(min-width: 801px) and (pointer: fine)');
 const revealItems=[...document.querySelectorAll('main > .section, main > section:not(.showcase)')];
 let revealObserver=null;
+/* Configure visibility observer / Налаштування спостерігача видимості */
 function configureReveal(){
  revealObserver?.disconnect();
  document.documentElement.classList.remove('motion-ready');
@@ -49,6 +52,7 @@ motionPreference.addEventListener?.('change',configureReveal);
 // Lightweight desktop parallax / Легкий паралакс для комп’ютерів
 const showcase=document.querySelector('.showcase');
 let framePending=false;
+/* Calculate bounded background offset / Обчислення обмеженого зміщення фону */
 function paintParallax(){
  framePending=false;
  if(!showcase)return;
