@@ -1,3 +1,16 @@
+// Split navigation and shared inner-page banner / Розділена навігація та банер внутрішніх сторінок
+const siteNav=document.querySelector('#nav');
+if(siteNav){
+ const left=document.createElement('div'),right=document.createElement('div');
+ left.className='nav-left';right.className='nav-right';
+ const links=[...siteNav.querySelectorAll('a')];
+ links.forEach(a=>{if(a.textContent.trim()==='Home')return;(/^(News|About|About Me|Live|Music|Repertoire)$/i.test(a.textContent.trim())?left:right).append(a);});
+ siteNav.replaceChildren(left,right);
+}
+if(!document.body.classList.contains('home')){
+ const main=document.querySelector('main'),heading=main?.querySelector('h1');
+ if(heading){const banner=document.createElement('section');banner.className='page-banner';banner.setAttribute('aria-label','Page introduction');banner.append(heading);main.before(banner);}
+}
 // Toggle mobile navigation / Перемикання мобільної навігації
 const menu=document.querySelector('.menu'),nav=document.querySelector('#nav');
 menu?.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
