@@ -40,6 +40,8 @@ nav a[aria-current=page]{color:var(--accent)}.reveal-pending:focus-within{opacit
 /* Reference layout: split navigation and editorial typography / Макет референсу: розділена навігація та типографіка */
 :root{--display:"Arial Narrow","Liberation Sans Narrow",Impact,sans-serif;--space:clamp(1.25rem,6.5vw,8rem)}
 body{background:#fff;color:#171717}
+
+/* Transparent overlay header / Прозора шапка поверх банера */
 header,.home header{position:absolute;inset:0 0 auto;z-index:20;background:transparent;border:0;color:#fff;padding:1.5rem var(--space);display:grid;grid-template-columns:minmax(0,1fr) 12rem minmax(0,1fr);gap:1rem;align-items:start}
 header .brand,.home .brand{grid-column:2;grid-row:1;text-align:center;font:400 clamp(1.5rem,2.8vw,3rem)/1 var(--display);letter-spacing:.15em;white-space:normal;max-width:none}
 header nav,.home header nav{display:contents}
@@ -50,9 +52,15 @@ h1,h2,.home .slide h1{font-family:var(--display);font-weight:400;text-transform:
 .home .slide{min-height:100svh;background-image:linear-gradient(90deg,#0009,transparent 80%),url('../assets/images/strings.svg');color:white;padding-top:8rem}
 .home .slide h1{font-size:clamp(3rem,7vw,8rem);max-width:13ch}
 .home .slide-copy{padding-bottom:3rem}
+
+/* Shared inner-page hero / Спільний банер внутрішніх сторінок */
 .page-banner{min-height:clamp(300px,50vw,640px);position:relative;display:flex;align-items:center;padding:8rem var(--space) 4rem;background:#72675a linear-gradient(90deg,#171717aa,#17171722);background-image:linear-gradient(90deg,#171717aa,#17171722),url('../assets/images/strings.svg');background-size:cover;background-position:center;color:white}
 .page-banner h1{font-size:clamp(3rem,7vw,8rem);margin:0;max-width:none}
+
+/* Decorative vertical divider / Декоративна вертикальна лінія */
 .page-banner::after{content:"";position:absolute;width:1px;height:clamp(70px,10vw,200px);background:#888;left:50%;bottom:calc(clamp(70px,10vw,200px) / -2);z-index:1}
+
+/* Light inner-page content / Світлий вміст внутрішніх сторінок */
 body:not(.home) main.section{padding-top:clamp(4rem,8vw,9rem);min-height:35vh}
 body:not(.home) main.section>.eyebrow{color:#76573e}
 body:not(.home) main.section .button{color:#171717}
@@ -63,8 +71,12 @@ body:not(.home) footer{background:#111;color:#fff}
 .home footer{background:#111;color:#fff}
 body:not(.home) .album-card{color:#fff}
 body:not(.home) .tile{color:#fff}
+
+/* Responsive navigation breakpoint / Точка переходу до мобільної навігації */
 @media(max-width:1250px){header,.home header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}header .brand,.home .brand{max-width:none}header .menu{display:block}header nav,.home header nav{display:none;width:100%;background:#111;padding:1rem}header nav.open,.home header nav.open{display:flex;flex-direction:column}header .nav-left,header .nav-right{display:flex;flex-direction:column;align-items:flex-start;gap:1rem}header nav a,.home nav a{font-size:1rem}.page-banner{padding-top:7rem}.home .slide{min-height:85svh}}
 
+
+/* Final font selection / Остаточний вибір шрифту */
 :root{--display:"Barlow Condensed","Arial Narrow",Impact,sans-serif}
 header .brand,.home .brand{font-weight:600;font-size:clamp(1.6rem,2.5vw,2.8rem);letter-spacing:.16em}
 header nav a,.home nav a{font-weight:500;font-size:clamp(.9rem,1.2vw,1.3rem);letter-spacing:.12em}
